@@ -119,25 +119,3 @@ h2 {
     display: block;
     width: 16em;
 }
-
-#bank {
-    padding: 2em 0;
-}
-
-#bank>ul {
-    list-style: none;
-    padding: 1em 0;
-}
-
-#bank>ul>li {
-    margin-top: 0.5em;
-}
-
-#bank>ul>li>span {
-    display: block;
-    width: auto;
-    margin: 0.2em;
-    padding: 0.2em;
-    background: #80808040;
-    font-size: 1.3em;
-}
